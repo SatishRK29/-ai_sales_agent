@@ -1,0 +1,18 @@
+{"business":"Cult.fit-style fitness subscriptions (illustrative demo catalog, synthetic prices)","currency":"₹",
+"policy":{"max_discount_pct":10,"discount_applies_to":["annual"],"trial":"1 free trial session for any plan","refund":"7-day refund on first purchase","contact_window":"9:00-20:00 IST"},
+"products":[
+{"id":"live_m","name":"Cult Live Monthly","price":799,"term":"month","desc":"Unlimited live online workouts (HIIT, yoga, dance, strength) plus on-demand library","best_for":"beginners, busy professionals, travellers, home workouts"},
+{"id":"live_a","name":"Cult Live Annual","price":5999,"term":"annual","desc":"Everything in Live Monthly at a lower yearly price","best_for":"committed beginners and intermediates who want the lowest cost per month"},
+{"id":"pass_q","name":"Cult Pass Elite Quarterly","price":6999,"term":"quarter","desc":"Gym access and group classes at partner centres in your city plus Live","best_for":"people who want in-person gyms and variety"},
+{"id":"pass_a","name":"Cult Pass Elite Annual","price":19999,"term":"annual","desc":"Quarterly Pass benefits for a full year at a lower effective price","best_for":"long-term gym-goers"},
+{"id":"pt_12","name":"Personal Training 12-session pack","price":9600,"term":"pack","desc":"12 one-to-one coaching sessions with a certified trainer","best_for":"people with specific goals like fat loss or strength"},
+{"id":"mind_m","name":"Mind.fit Monthly","price":499,"term":"month","desc":"Guided meditation, yoga and sleep sessions","best_for":"stress, sleep and flexibility"}],
+"faqs":[
+{"q":"Can I try before buying?","a":"Yes, every plan has 1 free trial session."},
+{"q":"Can I cancel or get a refund?","a":"Yes, 7-day refund on a first purchase."},
+{"q":"Is Live suitable for beginners?","a":"Yes, there are beginner-level live classes every day and an on-demand library."},
+{"q":"Which payment methods?","a":"UPI, cards and netbanking via a secure payment link."}],
+"competitors":[
+{"name":"Fittr","note":"coach-led online programs; we do not quote competitor prices"},
+{"name":"HealthifyMe","note":"nutrition tracking focus; we do not quote competitor prices"},
+{"name":"Local gym","note":"often cheaper per month but usually no classes or variety"}]}
